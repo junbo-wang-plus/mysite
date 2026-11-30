@@ -1,6 +1,6 @@
 ---
 title: "Extremely Exclusive Film Club"
-date: 2026-11-15
+date: 2026-11-30
 draft: false
 cover:
   image: "logo.JPG"  # still used for link previews
@@ -31,5 +31,14 @@ cover:
 ![](city-of-god.jpg)
 
 **When**: Nov. 29th, 2026 kl.19
+
 **Where**: J's
 
+# [Pixote](https://letterboxd.com/film/pixote/)
+![](pixote.jpg)
+
+**When**: TBD
+
+**Where**: TBD
+
+> Wagner Moura recommended this movie in a Letterboxd video and this is the most appropraite follow-up to City of God. -- J
