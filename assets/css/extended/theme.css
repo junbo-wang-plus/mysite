@@ -25,10 +25,12 @@
     --paper: rgba(232, 232, 233, .70);    /* reading panel on posts */
     --wave: #B4B5B9;          /* light grey shade on the fog */
 
+    /* One typeface site-wide: Brawler. The four roles stay as names so the
+       rules that use them read clearly, but they all point at the same font. */
     --font-display: "Brawler", Georgia, serif;
-    --font-read: "Newsreader", Georgia, serif;
-    --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --font-read: var(--font-display);
+    --font-ui: var(--font-display);
+    --font-mono: var(--font-display);
 }
 
 :root[data-theme="dark"] {
