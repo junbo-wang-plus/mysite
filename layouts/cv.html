@@ -4,7 +4,7 @@
   the entry, collapsing to one column on phones; prints as a plain document.
 */ -}}
 {{- define "main" }}
-{{- $cv := site.Data.cv }}
+{{- $cv := hugo.Data.cv }}
 <article class="post-single cv">
   <header class="cv-head">
     <h1 class="post-title">{{ $cv.name }}</h1>
