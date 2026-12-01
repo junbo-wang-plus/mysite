@@ -25,8 +25,10 @@
     --paper: rgba(232, 232, 233, .70);    /* reading panel on posts */
     --wave: #B4B5B9;          /* light grey shade on the fog */
 
-    /* One typeface site-wide: Brawler. The four roles stay as names so the
-       rules that use them read clearly, but they all point at the same font. */
+    /* Brawler everywhere except the body text of posts (--font-post). The
+       four Brawler roles stay as names so the rules that use them read
+       clearly, but they all point at the same font. */
+    --font-post: "Abyssinica SIL", Georgia, serif;
     --font-display: "Brawler", Georgia, serif;
     --font-read: var(--font-display);
     --font-ui: var(--font-display);
@@ -421,7 +423,7 @@ body::before {
 
 /* Reading text */
 .post-content {
-    font-family: var(--font-read);
+    font-family: var(--font-post);
     font-size: 20px;
     line-height: 1.65;
     color: var(--content);
@@ -450,7 +452,7 @@ body::before {
     margin: 36px 0;
     padding: 6px 0 6px 72px;
     border: 0;
-    font-family: var(--font-read);
+    font-family: var(--font-post);
     font-style: italic;
     font-size: 30px;
     line-height: 1.3;
