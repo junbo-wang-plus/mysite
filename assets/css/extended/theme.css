@@ -28,7 +28,7 @@
     /* Brawler everywhere except the body text of posts (--font-post). The
        four Brawler roles stay as names so the rules that use them read
        clearly, but they all point at the same font. */
-    --font-post: "Abyssinica SIL", Georgia, serif;
+    --font-post: "Amiri", Georgia, serif;
     --font-display: "Brawler", Georgia, serif;
     --font-read: var(--font-display);
     --font-ui: var(--font-display);
