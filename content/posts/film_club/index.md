@@ -34,11 +34,10 @@ cover:
 
 **Where**: J's
 
-# [Pixote](https://letterboxd.com/film/pixote/)
-![](pixote.jpg)
+# [Monsters, Inc.](https://letterboxd.com/film/monsters-inc/)
+![](monstersinc.jpg)
 
-**When**: TBD
+**When**: 2028!
 
 **Where**: TBD
 
-> Wagner Moura recommended this movie in a Letterboxd video and this is the most appropraite follow-up to City of God. -- J
