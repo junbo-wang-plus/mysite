@@ -1,6 +1,6 @@
 ---
 title: "Extremely Exclusive Film Club"
-date: 2026-11-30
+date: 2026-12-07
 draft: false
 cover:
   image: "logo.JPG"  # still used for link previews
@@ -37,7 +37,7 @@ cover:
 # [Monsters, Inc.](https://letterboxd.com/film/monsters-inc/)
 ![](monstersinc.jpg)
 
-**When**: 2028!
+**When**: 2027!
 
 **Where**: TBD
 
