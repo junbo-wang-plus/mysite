@@ -2,6 +2,7 @@
 title: "Clay Log 3"
 date: 2026-12-19
 draft: false
+photogrid: true
 cover:
   image: "DSCF0090.jpg"
 ---
